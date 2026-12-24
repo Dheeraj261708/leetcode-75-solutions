@@ -156,6 +156,7 @@ cd leetcode-75-solutions
 | [0002-add-two-numbers](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0062-unique-paths](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0062-unique-paths/) | Medium |
+| [0319-bulb-switcher](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0836-rectangle-overlap/) | Easy |
@@ -765,4 +766,8 @@ cd leetcode-75-solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->

@@ -159,6 +159,7 @@ cd leetcode-75-solutions
 | [0319-bulb-switcher](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0836-rectangle-overlap/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -379,6 +380,7 @@ cd leetcode-75-solutions
 | [0399-evaluate-division](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0437-path-sum-iii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0437-path-sum-iii/) | Medium |
 | [0547-number-of-provinces](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0968-binary-tree-cameras](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0968-binary-tree-cameras/) | Hard |
@@ -407,6 +409,7 @@ cd leetcode-75-solutions
 | [0322-coin-change](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0322-coin-change/) | Medium |
 | [0399-evaluate-division](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0547-number-of-provinces](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/1096-brace-expansion-ii/) | Hard |
@@ -493,6 +496,7 @@ cd leetcode-75-solutions
 | ------- | ------- |
 | [0136-single-number](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0136-single-number/) | Easy |
 | [0338-counting-bits](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0338-counting-bits/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |

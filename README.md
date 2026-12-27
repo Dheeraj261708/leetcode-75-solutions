@@ -149,6 +149,7 @@ cd leetcode-75-solutions
 | [3498-reverse-degree-of-a-string](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -179,6 +180,7 @@ cd leetcode-75-solutions
 | [3875-construct-uniform-parity-array-i](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -548,6 +550,7 @@ cd leetcode-75-solutions
 | [2390-removing-stars-from-a-string](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |

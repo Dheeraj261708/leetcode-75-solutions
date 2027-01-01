@@ -523,6 +523,7 @@ cd leetcode-75-solutions
 | [0033-search-in-rotated-sorted-array](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0162-find-peak-element/) | Medium |
+| [0278-first-bad-version](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0450-delete-node-in-a-bst](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
@@ -682,6 +683,7 @@ cd leetcode-75-solutions
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/Dheeraj261708/leetcode-75-solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
